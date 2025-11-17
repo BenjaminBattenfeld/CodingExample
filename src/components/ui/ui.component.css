@@ -1,0 +1,40 @@
+﻿.keys{
+  display: flex;
+  flex-direction: column;
+  max-width: fit-content;
+  gap: 8px;
+}
+
+.keys .collection{
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.keys .collection .row{
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+}
+.keys .key#key-space{
+  width: 100%;
+}
+
+
+
+.keys .key{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid black;
+  border-radius: 16px;
+  corner-shape: squircle;
+}
+.keys .key:empty{
+  border-color: transparent;
+}
+.keys .key.active{
+  background: rgba(0 0 0 / .2);
+}
